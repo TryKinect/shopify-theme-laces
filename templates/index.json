@@ -47,7 +47,6 @@
         "proof_2",
         "proof_3"
       ],
-      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/Couple_in_Laces_Hoodies.png",
         "image_mobile": "shopify://shop_images/Couple_in_Laces_Hoodies.png",
@@ -104,6 +103,7 @@
         "proof_FTwJbY",
         "proof_hgJihP"
       ],
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/LACES_-_website_headers_6.jpg",
         "image_mobile": "shopify://shop_images/LACES_-_website_headers_3_fd804ad3-31f1-4e2e-a351-7c7396ff2bf2.jpg",
