@@ -1,8 +1,24 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "l_hero": {
       "type": "laces-hero",
       "blocks": {
+        "proof_7rxxHT": {
+          "type": "proof",
+          "settings": {
+            "text": "Free shipping on orders $50+",
+            "link": ""
+          }
+        },
         "proof_1": {
           "type": "proof",
           "settings": {
@@ -26,9 +42,67 @@
         }
       },
       "block_order": [
+        "proof_7rxxHT",
         "proof_1",
         "proof_2",
         "proof_3"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/Couple_in_Laces_Hoodies.png",
+        "image_mobile": "shopify://shop_images/Couple_in_Laces_Hoodies.png",
+        "overlay": 55,
+        "eyebrow": "The gift they'll actually wear",
+        "heading": "The one you grab\non the way out.",
+        "use_h1": false,
+        "text": "Made with athletes who needed one hoodie for practice, the drive home, and everything in between.",
+        "button_1_label": "Shop hoodies",
+        "button_1_link": "shopify://collections/hoodies",
+        "button_2_label": "Shop hats",
+        "button_2_link": "shopify://collections/all-hats",
+        "layout": "full",
+        "text_align": "left",
+        "height_desktop": 90,
+        "height_mobile": 85
+      }
+    },
+    "laces_hero_zzUwyk": {
+      "type": "laces-hero",
+      "blocks": {
+        "proof_NFy97Q": {
+          "type": "proof",
+          "settings": {
+            "text": "Free shipping on orders $50+",
+            "link": ""
+          }
+        },
+        "proof_ezWVja": {
+          "type": "proof",
+          "settings": {
+            "text": "Free shipping on orders $50+",
+            "link": ""
+          }
+        },
+        "proof_FTwJbY": {
+          "type": "proof",
+          "settings": {
+            "text": "30-day easy returns",
+            "link": "shopify://policies/refund-policy"
+          }
+        },
+        "proof_hgJihP": {
+          "type": "proof",
+          "settings": {
+            "text": "5% of every sale funds athletes",
+            "link": "shopify://pages/laces-athlete-fund"
+          }
+        }
+      },
+      "block_order": [
+        "proof_NFy97Q",
+        "proof_ezWVja",
+        "proof_FTwJbY",
+        "proof_hgJihP"
       ],
       "settings": {
         "image": "shopify://shop_images/LACES_-_website_headers_6.jpg",
@@ -218,7 +292,9 @@
             "title": "A first of its kind",
             "text": "An original icon co-designed by Cal athletes. 20% of every sale goes to each attributed athlete, and 10% to the Cal LACES Athlete Fund.",
             "cta": "Shop the collab",
-            "link": "shopify://pages/cal-athletes"
+            "link": "shopify://pages/cal-athletes",
+            "collection": "",
+            "product": ""
           }
         },
         "s_wkb": {
@@ -229,6 +305,7 @@
             "text": "To know ball is to understand the game better than most. Any woman who gets it done knows ball.",
             "cta": "Shop the collection",
             "link": "shopify://pages/women-know-ball",
+            "collection": "",
             "product": "women-know-ball-black"
           }
         },
@@ -240,7 +317,9 @@
             "title": "Built by athletes, together",
             "text": "Through in-app polls, athletes contribute directly to the design of bold, meaningful hats.",
             "cta": "Shop Voices",
-            "link": "shopify://collections/voices-collection"
+            "link": "shopify://collections/voices-collection",
+            "collection": "",
+            "product": ""
           }
         },
         "s_bloom": {
@@ -251,7 +330,9 @@
             "title": "Rooted in the Bay",
             "text": "A fresh take on everyday dining, bringing people together through thoughtful food and community.",
             "cta": "Shop the collab",
-            "link": "shopify://products/bloom-x-laces-2"
+            "link": "shopify://products/bloom-x-laces-2",
+            "collection": "",
+            "product": ""
           }
         },
         "s_bahc": {
@@ -262,7 +343,9 @@
             "title": "The world's game, in the Bay",
             "text": "Our third collaboration hat with the BAHC, the group bringing the tournament to the Bay.",
             "cta": "Shop the collab",
-            "link": "shopify://collections/bahc"
+            "link": "shopify://collections/bahc",
+            "collection": "",
+            "product": ""
           }
         }
       },
@@ -296,7 +379,8 @@
             "text": "Holds its shape from day one. The stiff front panel keeps its form, the flat brim stays crisp, and the snap closure gives a clean, dialed-in fit every time.",
             "specs": "Structured crown, Flat brim, Snap closure",
             "cta": "Shop snapbacks",
-            "collection": "snapback"
+            "collection": "snapback",
+            "link": ""
           }
         },
         "p_dad": {
@@ -308,7 +392,8 @@
             "text": "Unstructured, so the crown is soft and molds to your head over time. Sits low, breaks in like your favorite tee, and the adjustable strap fits everyone.",
             "specs": "Unstructured crown, Curved brim, Strap closure",
             "cta": "Shop dad hats",
-            "collection": "dad-hat"
+            "collection": "dad-hat",
+            "link": ""
           }
         }
       },
@@ -620,6 +705,7 @@
         "k_film_4",
         "k_film_1"
       ],
+      "disabled": true,
       "settings": {
         "eyebrow": "Every purchase supports rising athletes",
         "heading": "Made for the ones\nwho know ball.",
@@ -629,11 +715,11 @@
         "button_2_link": "shopify://collections/new-arrivals",
         "height_desktop": 95,
         "height_mobile": 80
-      },
-      "disabled": true
+      }
     },
     "k_bestsellers": {
       "type": "featured-collection",
+      "disabled": true,
       "settings": {
         "title": "Bestsellers",
         "collection": "best-sellers",
@@ -644,8 +730,7 @@
         "color_scheme": "default",
         "show_view_all": true,
         "full_width": false
-      },
-      "disabled": true
+      }
     },
     "k_categories": {
       "type": "gallery",
@@ -709,6 +794,7 @@
         "k_cat_collabs",
         "k_cat_berkeley"
       ],
+      "disabled": true,
       "settings": {
         "grid_desktop": 4,
         "grid_mobile": "1",
@@ -725,11 +811,11 @@
         "overlay_style": "full image-overlay--bg-shadow",
         "overlay_padding": "large",
         "button_style": "secondary"
-      },
-      "disabled": true
+      }
     },
     "k_new_arrivals": {
       "type": "featured-collection",
+      "disabled": true,
       "settings": {
         "title": "New Arrivals",
         "collection": "new-arrivals",
@@ -740,8 +826,7 @@
         "color_scheme": "default",
         "show_view_all": true,
         "full_width": false
-      },
-      "disabled": true
+      }
     },
     "image_with_text_overlay_j4cP3k": {
       "type": "image-with-text-overlay",
@@ -777,6 +862,7 @@
         "k_cal_text",
         "k_cal_button"
       ],
+      "disabled": true,
       "name": "Cal Athletes banner",
       "settings": {
         "image": "shopify://shop_images/LACES_-_website_headers_1_e0626fe7-2bc3-477e-89c3-dac23b664815.jpg",
@@ -789,8 +875,7 @@
         "text_alignment": "bottom left",
         "mobile_overlay_under": false,
         "overlay_style": "shadow"
-      },
-      "disabled": true
+      }
     },
     "shop_the_look_pA463Q": {
       "type": "shop-the-look",
@@ -824,6 +909,7 @@
         "heading_7zGVGK",
         "text_Gkf63E"
       ],
+      "disabled": true,
       "name": "Shop the look",
       "settings": {
         "image": "shopify://shop_images/LACES_-_website_headers_2_649f235a-0b9a-430c-8ce1-71bccccf948c.jpg",
@@ -843,11 +929,11 @@
         "text_alignment": "top left",
         "mobile_overlay_over": true,
         "overlay_style": "shadow"
-      },
-      "disabled": true
+      }
     },
     "featured_collection_ApQGxa": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "LACES Signature",
       "settings": {
         "title": "NEW! LACES Signature Collection",
@@ -859,11 +945,11 @@
         "color_scheme": "default",
         "show_view_all": true,
         "full_width": false
-      },
-      "disabled": true
+      }
     },
     "k_rep_your_team": {
       "type": "featured-collection",
+      "disabled": true,
       "settings": {
         "title": "Football",
         "collection": "football",
@@ -874,11 +960,11 @@
         "color_scheme": "default",
         "show_view_all": true,
         "full_width": false
-      },
-      "disabled": true
+      }
     },
     "k_rep_your_city": {
       "type": "featured-collection",
+      "disabled": true,
       "settings": {
         "title": "Rep Your City",
         "collection": "rep-your-city",
@@ -889,8 +975,7 @@
         "color_scheme": "default",
         "show_view_all": true,
         "full_width": false
-      },
-      "disabled": true
+      }
     },
     "1594970282022": {
       "type": "gallery",
@@ -957,6 +1042,7 @@
         "1594970282022-2",
         "2dd86b78-97bb-4755-bfa0-11df7ebdd780"
       ],
+      "disabled": true,
       "settings": {
         "grid_desktop": 2,
         "grid_mobile": "1",
@@ -973,8 +1059,7 @@
         "overlay_style": "full image-overlay--bg-shadow",
         "overlay_padding": "large",
         "button_style": "link"
-      },
-      "disabled": true
+      }
     },
     "1582890034959": {
       "type": "rich-text",
@@ -990,13 +1075,13 @@
       "block_order": [
         "82015dc2-a421-4e4c-a9c7-0738e744ce6a"
       ],
+      "disabled": true,
       "settings": {
         "height": "medium",
         "text_alignment": "center",
         "full_width": false,
         "color_scheme": "default"
-      },
-      "disabled": true
+      }
     },
     "16148743091427bc38": {
       "type": "image-with-text",
@@ -1020,6 +1105,7 @@
         "98728156-df44-4876-965e-1af1683386af",
         "38dcca23-fdbf-43b6-a8f2-3aff649ebde7"
       ],
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/Pittsburgh-Football-Hat-7.jpg",
         "image_2": "shopify://shop_images/Tennessee-Football-Hat-5.jpg",
@@ -1028,12 +1114,12 @@
         "image_position": "left",
         "text_alignment": "left",
         "color_scheme": "1"
-      },
-      "disabled": true
+      }
     }
   },
   "order": [
     "l_hero",
+    "laces_hero_zzUwyk",
     "l_categories",
     "l_rail_best",
     "l_fund",
